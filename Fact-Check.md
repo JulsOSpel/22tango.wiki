@@ -11,5 +11,5 @@ To enable fact-checking you need to be the owner of the server and all you have 
 
 `2!factcheck status` gives the status of fact-checking.
 
-### **Common Issue**
+### **Common Issue** :exclamation:
 If the commands do not register it could be related to this [issue.](https://github.com/JulsOSpel/22tango/wiki/Common-Issues#settings-not-applying)
