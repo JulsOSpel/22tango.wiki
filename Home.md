@@ -1,2 +1,2 @@
-# Home
-## **22tango wiki!** (WIP) 
+# **22tango wiki!** (WIP) 
+
